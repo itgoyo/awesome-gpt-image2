@@ -202,6 +202,7 @@ Standalone apps, local studios, generators, playgrounds, SDK demos, and command-
 | [Maynor996/gpt-image-2-for-marketing-visuals](https://github.com/Maynor996/gpt-image-2-for-marketing-visuals) | — | — | What GPT Image 2 is and why it fits marketing visuals better than generic AI art tools. |
 | [Fro4yhbf/ChatGPT-Image-25-.-2025-.-02_04_03](https://github.com/Fro4yhbf/ChatGPT-Image-25-.-2025-.-02_04_03) | TypeScript | — | шщшщ |
 
+| [Emu](https://image.tinchak0207.xyz) | — | — | Online GPT Image 2 & Nano Banana Pro generator — no relay station setup or API key required, sign in and download. |
 ## APIs Proxies and Gateways
 
 API wrappers, reverse-engineered gateways, proxy servers, and SDK packages exposing GPT-Image-2 endpoints.

@@ -201,6 +201,7 @@ Standalone apps, local studios, generators, playgrounds, SDK demos, and command-
 | [Maynor996/gpt-image-2-vs-older-image-models](https://github.com/Maynor996/gpt-image-2-vs-older-image-models) | — | — | What makes GPT Image 2 feel different from older image models, based on official OpenAI image-generation capabilities. |
 | [Maynor996/gpt-image-2-for-marketing-visuals](https://github.com/Maynor996/gpt-image-2-for-marketing-visuals) | — | — | What GPT Image 2 is and why it fits marketing visuals better than generic AI art tools. |
 | [Fro4yhbf/ChatGPT-Image-25-.-2025-.-02_04_03](https://github.com/Fro4yhbf/ChatGPT-Image-25-.-2025-.-02_04_03) | TypeScript | — | шщшщ |
+| [ReMynd](https://remyndai.com) | - | Freemium | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 ## APIs Proxies and Gateways
 
